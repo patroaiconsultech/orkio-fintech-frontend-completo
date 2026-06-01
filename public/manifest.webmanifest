@@ -1,0 +1,9 @@
+{
+  "name": "Fintegra Capital | PatroAI",
+  "short_name": "Fintegra",
+  "start_url": "/fintech",
+  "display": "standalone",
+  "background_color": "#07111f",
+  "theme_color": "#07111f",
+  "description": "Originação inteligente de crédito estruturado e home equity com agentes de IA."
+}
